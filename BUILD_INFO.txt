@@ -1,1 +1,1 @@
-Built from Worldline-Plugins/plugin-magento-graph-ql-PRE-RELEASE@1.54.0 on Thu Nov 19 15:21:39 UTC 2026
+Built from Worldline-Plugins/plugin-magento-graph-ql-PRE-RELEASE@1.55.0 on Wed Dec  2 15:18:00 UTC 2026
