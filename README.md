@@ -1,4 +1,4 @@
-# Worldline Online Payments
+# Worldline GoPay
 
 ## Graph QL
 
@@ -15,6 +15,13 @@ This addon is also included into:
 - [main plugin for adobe commerce](https://github.com/wl-online-payments-direct/plugin-magento)
 
 ### Change log:
+
+### 1.56.0
+- Added: BLIK payment method
+- Changed: Update the Chèque Vacances Connect payment method and its management
+- Changed: Add split between Oney 3x4x and Oney3x & Oney4x
+- Changed: Rebrand module labels and descriptions
+- Fixed: Update FR translations
 
 ### 1.55.0
 - Added: MB Way payment method
